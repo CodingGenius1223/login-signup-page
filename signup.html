@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sign up</title>
+        <link rel="stylesheet" href="./signup.css">
+    </head>
+    <body>
+        <div class="container">
+            <img src="./assessts/user (2).png">
+            <h3>Sign up</h3>
+            <form>
+            <label> <img src="./assessts/user (1).png">Enter the username</label>
+            <input type="name" placeholder="Enter the username" required>
+            <label><img src="./assessts/telephone.png">Enter the number</label>
+            <input type="tel" placeholder="Enter the number" required maxlength="10">
+            <label> <img src="./assessts/email.png">Enter the gmail</label>
+            <input type="mail" placeholder="Enter the mail" required>
+            <label> <img src="./assessts/padlock.png">Enter the Password</label>
+            <input type="password" id="password" name="password" required minlength="8" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$" 
+            title="Minimum 8 character with uppercase,lowercase,number and special character" required placeholder="Enter the Password">
+             <label> <img src="./assessts/padlock.png">Confirm Password</label>
+            <input type="password" id="Confirm Password" name="ConfirmPassword" placeholder="Enter the confirm Password" required>
+            <button type="submit">Sign up</button>
+            <p>Already have an account?<a href="./loginpage.html"> Register Page</a></p>
+    </body> 
+</html>
